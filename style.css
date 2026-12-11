@@ -1,0 +1,244 @@
+/* Import Google Fonts for an aesthetic look */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #faf7f2;
+    color: #1f2933;
+    min-height: 100vh;
+}
+
+/* Destination-Specific Page Backgrounds & Vibes */
+body.theme-manali {
+    /* Crisp snowy & icy Himalayan blue vibe */
+    background-color: #eef6fb;
+    background-image: radial-gradient(circle at top right, #d6ecfa 0%, #eef6fb 45%, #f8fbff 100%);
+}
+
+body.theme-jaipur {
+    /* Warm sandstone & royal terracotta vibe */
+    background-color: #fdf3e7;
+    background-image: radial-gradient(circle at top right, #fbe0c3 0%, #fdf3e7 50%, #fffaf5 100%);
+}
+
+body.theme-kyoto {
+    /* Warm torii sunset & sakura blush vibe */
+    background-color: #fdf0ec;
+    background-image: radial-gradient(circle at top right, #fbd5c8 0%, #fdf0ec 50%, #fff9f7 100%);
+}
+
+body.theme-switzerland {
+    /* Fresh alpine meadow & glacier slate-blue vibe */
+    background-color: #edf5f3;
+    background-image: radial-gradient(circle at top right, #d2e7e2 0%, #edf5f3 50%, #f7fbfa 100%);
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Navbar Styling */
+.navbar {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand {
+    font-size: 1.7rem;
+    color: #0f766e !important;
+    letter-spacing: 0.5px;
+}
+
+/* Hero Banner on Home Page - Natural Photo with only a light text-readability shadow */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.32)), 
+                url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 115px 20px;
+    border-radius: 0 0 36px 36px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* Section Accent Tags */
+.section-tag {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.tag-domestic {
+    background-color: #ffedd5;
+    color: #c2410c;
+}
+
+.tag-foreign {
+    background-color: #ccfbf1;
+    color: #0f766e;
+}
+
+/* Interactive Destination Cards */
+.destination-card {
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 20px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.12);
+}
+
+.destination-card img {
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Plan Your Own Trip Form Card (Pure HTML + CSS, Zero JS) */
+.planner-card {
+    background: #ffffff;
+    border-radius: 24px;
+    border: 1px solid rgba(15, 118, 110, 0.12);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.planner-card .form-control,
+.planner-card .form-select {
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    padding: 10px 14px;
+    font-size: 0.92rem;
+}
+
+.planner-card .form-control:focus,
+.planner-card .form-select:focus {
+    border-color: #0f766e;
+    box-shadow: 0 0 0 0.2rem rgba(15, 118, 110, 0.15);
+}
+
+/* Pure CSS Confirmation Banner using :target (No JavaScript!) */
+.submitted-banner {
+    display: none;
+    background-color: #ecfdf5;
+    border: 1px solid #10b981;
+    color: #065f46;
+    border-radius: 14px;
+    padding: 16px 20px;
+}
+
+.submitted-banner:target {
+    display: block;
+}
+
+/* View Itinerary Button - Keeps same hue, only darkens slightly on hover */
+.btn-explore {
+    background-color: #0f766e;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    padding: 9px 24px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-explore:hover,
+.btn-explore:focus,
+.btn-explore:active {
+    background-color: #094d48;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Trip Summary Box & Day Cards per Destination Vibe */
+.trip-summary-card {
+    background: #ffffff;
+    border-top: 4px solid #0f766e;
+    border-radius: 18px;
+}
+
+.theme-manali .trip-summary-card,
+.theme-manali .day-card {
+    border-color: #0284c7;
+}
+
+.theme-jaipur .trip-summary-card,
+.theme-jaipur .day-card {
+    border-color: #d97706;
+}
+
+.theme-kyoto .trip-summary-card,
+.theme-kyoto .day-card {
+    border-color: #e11d48;
+}
+
+.theme-switzerland .trip-summary-card,
+.theme-switzerland .day-card {
+    border-color: #0d9488;
+}
+
+/* Itinerary Day Cards with Photo Thumbnails */
+.day-card {
+    background: #ffffff;
+    border-left: 5px solid #0f766e;
+    border-radius: 16px;
+    padding: 18px 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease;
+}
+
+.day-card:hover {
+    transform: translateX(6px);
+}
+
+.day-thumb {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Photo Strip on Destination Pages */
+.highlight-photo {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transition: transform 0.35s ease;
+}
+
+.highlight-photo:hover {
+    transform: scale(1.03);
+}
+
+.place-banner {
+    height: 340px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+footer {
+    background-color: #134e4a;
+    color: #ffffff;
+    margin-top: 70px;
+}
